@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Конфиденциальные документы — Проект «Кальмар»</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Courier New', monospace;
+            background: #000 url('https://i.imgur.com/8k3aZ7L.jpg') no-repeat center center fixed;
+            background-size: cover;
+            color: #ddd;
+            line-height: 1.6;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            background: rgba(0, 0, 0, 0.85);
+            border: 1px solid #444;
+            border-radius: 10px;
+            padding: 30px;
+            box-shadow: 0 0 30px rgba(255, 0, 0, 0.3);
+            position: relative;
+        }
+
+        h1, h2 {
+            color: #FF6B6B;
+            text-align: center;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        h1 {
+            font-size: 28px;
+        }
+
+        h2 {
+            font-size: 20px;
+            border-bottom: 1px dashed #666;
+            padding-bottom: 10px;
+        }
+
+        p, .clause {
+            margin-bottom: 15px;
+            text-align: justify;
+            font-size: 15px;
+        }
+
+        .clause {
+            color: #ccc;
+            padding: 10px;
+            background: rgba(50, 0, 0, 0.2);
+            border-left: 3px solid #FF6B6B;
+            font-style: italic;
+        }
+
+        .signature {
+            margin-top: 40px;
+            text-align: right;
+        }
+
+        .signature p {
+            margin: 5px 0;
+        }
+
+        .stamp {
+            position: absolute;
+            top: 40px;
+            right: 40px;
+            width: 180px;
+            height: 180px;
+            background: url('') no-repeat;
+            background-size: contain;
+            opacity: 0.15;
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 50px;
+            color: #777;
+            font-size: 12px;
+            font-style: italic;
+        }
+
+        .warning {
+            color: #FF0000;
+            text-align: center;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin: 20px 0;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0% { opacity: 0.7; }
+            50% { opacity: 1; }
+            100% { opacity: 0.7; }
+        }
+
+        .back-btn {
+            display: block;
+            width: 200px;
+            margin: 30px auto;
+            padding: 12px 20px;
+            background-color: #FF6B6B;
+            color: white;
+            text-align: center;
+            border: none;
+            border-radius: 6px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .back-btn:hover {
+            background-color: #E94F4F;
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+    <div class="stamp"></div>
+
+    <div class="container">
+        <h1>Конфиденциально — Уровень 9</h1>
+        <p class="warning">ДОСТУП ЗАПРЕЩЁН БЕЗ РАЗРЕШЕНИЯ ГРУППЫ «Лейтенант Дж. Хван»</p>
+
+        <h2>ДОКУМЕНТ №SG-774-Δ</h2>
+        <p><strong>Тема:</strong> Утверждение прав на использование частного острова и средств принуждения в рамках Проекта «Кальмар»</p>
+        <p><strong>Дата:</strong> 15 апреля 2025 г.</p>
+        <p><strong>Автор:</strong> Директорат Операций, Сектор 7</p>
+
+        <h2>1. Право собственности на территорию</h2>
+        <p>На основании Заключения №441/К-Ω от 12.03.2025 г., территория острова <strong>«Остров 9-Δ»</strong> (бывш. необитаемый архипелаг в Жёлтом море, координаты: 37°12'44"N, 126°32'11"E) передана в полное и бессрочное владение <em>Консорциуму «Squid Game Initiative»</em> (далее — Консорциум).</p>
+        <p class="clause">Согласно статье 12b международного протокола «О нейтральных территориях», остров исключён из юрисдикции всех государств. Все спутниковые съёмки и радиосигналы подавляются автоматически.</p>
+
+        <h2>2. Разрешение на применение средств контроля</h2>
+        <p>Консорциуму предоставлено право использовать <strong>неограниченные средства принуждения</strong> в целях поддержания порядка и выполнения протокола «Выживание».</p>
+        <p class="clause">Включая, но не ограничиваясь: огнестрельное оружие, электрошокеры, парализующие газы, физическое принуждение и другие методы, одобренные Комитетом по этике (протокол №ET-9).</p>
+        <p>Смертельные исходы не подпадают под юрисдикцию гражданского права, так как все участники подписали <strong>Форму отказа от претензий (ФОП-9)</strong> до начала.</p>
+
+        <h2>3. Участники и их статус</h2>
+        <p>Все участники зарегистрированы под кодовыми номерами. Личности засекречены. Вся биометрия, ДНК и нейроактивность передаются в реальном времени в Центральный сервер (Глубина 9).</p>
+        <p class="clause">Участник, покинувший территорию без разрешения, подлежит немедленной деактивации согласно п. 7.3 Договора о добровольном участии.</p>
+
+        <h2>4. Подписи и утверждение</h2>
+        <div class="signature">
+            <p><strong>Генеральный Директор —</strong></p>
+            <p>О. Ким</p>
+            <p><em>Подпись: [ЭЛЕКТРОННАЯ ПОДПИСЬ АКТИВНА]</em></p>
+            <p><em>Код доступа: SG-Ω-7741-Δ</em></p>
+        </div>
+
+        <div class="signature">
+            <p><strong>Глава Безопасности —</strong></p>
+            <p>Лейтенант Дж. Хван</p>
+            <p><em>Удостоверение: #SG-SEC-001</em></p>
+        </div>
+
+        <p class="warning">ДАННЫЙ ДОКУМЕНТ ЯВЛЯЕТСЯ СОБСТВЕННОСТЬЮ КОНСОРЦИУМА. РАЗГЛАШЕНИЕ — СМЕРТЕЛЬНО</p>
+
+   
+
+
+    <div class="footer">
+        &copy; 2025 Консорциум «Squid Game Initiative». Все права — за пределами закона.
+    </div>
+</body>
+</html>

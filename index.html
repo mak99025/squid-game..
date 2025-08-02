@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Игра в кальмара: Реальная жизнь</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #111;
+            color: #eee;
+            line-height: 1.8;
+        }
+
+        header {
+            background-color: #FFCC66;
+            color: #000;
+            text-align: center;
+            padding: 30px 20px;
+            font-size: 28px;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            box-shadow: 0 4px 15px rgba(255, 204, 102, 0.4);
+        }
+
+        .container {
+            display: flex;
+            max-width: 1200px;
+            margin: 30px auto;
+            background: #1a1a1a;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+        }
+
+        aside {
+            width: 35%;
+            background: #000;
+            padding: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .left-image {
+            width: 100%;
+            height: auto;
+            display: block;
+            object-fit: cover;
+            filter: brightness(0.9) contrast(1.1);
+        }
+
+        main {
+            width: 65%;
+            padding: 40px;
+            background: #222;
+            color: #ddd;
+        }
+
+        h2 {
+            color: #FF6B6B;
+            margin-bottom: 20px;
+            font-size: 24px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        p {
+            margin-bottom: 20px;
+            font-size: 16px;
+            color: #ccc;
+        }
+
+        button {
+            background-color: #FF6B6B;
+            color: white;
+            border: none;
+            padding: 14px 28px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            border-radius: 6px;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            box-shadow: 0 4px 10px rgba(255, 107, 107, 0.3);
+        }
+
+        button:hover {
+            background-color: #E94F4F;
+            transform: scale(1.05);
+        }
+
+        .fade-in {
+            opacity: 0;
+            transition: opacity 1s ease;
+        }
+
+        .fade-in.active {
+            opacity: 1;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="flicker">
+        Игра в кальмара: Реальная жизнь
+    </header>
+
+    <div class="container">
+        <aside>
+            <img src="image1.jpg" alt="Игра в кальмара" class="left-image">
+        </aside>
+
+        <main>
+            <section class="welcome fade-in">
+                <h2>Добро пожаловать</h2>
+                <p>Вы были <span class="accent-red">выбраны</span> для участия в проекте <strong>«Игра в кальмара»</strong>.</p>
+                <p>Это не шутка. Это не игра. Это <span class="accent-blue">реальность</span>.</p>
+                <p>Согласие получено. Участие — <span class="accent-red">обязательно</span>.</p>
+                <button id="startBtn">Принять условия</button>
+            </section>
+
+            <section class="rules fade-in" style="display: none;">
+                <h2>Правила</h2>
+                <p>1. Вы не можете покинуть территорию после начала.</p>
+                <p>2. Все решения принимаются <span class="accent-yellow">самостоятельно</span>.</p>
+                <p>3. Каждое действие имеет <span class="accent-red">последствия</span>.</p>
+                <p>4. <span class="accent-red">Выживет</span> только один.</p>
+                <button id="nextBtn">Подписать договор</button>
+            </section>
+        </main>
+    </div>
+
+    <footer>
+        &copy; 2025 Project Squid Game. Все участники добровольны. Все исходы предопределены.
+    </footer>
+
+    <script>
+        const welcome = document.querySelector('.welcome');
+        const rules = document.querySelector('.rules');
+        const startBtn = document.getElementById('startBtn');
+        const nextBtn = document.getElementById('nextBtn');
+
+        welcome.classList.add('active');
+
+        startBtn.addEventListener('click', () => {
+            welcome.style.display = 'none';
+            rules.style.display = 'block';
+            rules.classList.add('active');
+        });
+
+        nextBtn.addEventListener('click', () => {
+            // Переход на страницу договора
+            window.location.href = 'contract.html';
+        });
+    </script>
+
+</body>
+</html>
